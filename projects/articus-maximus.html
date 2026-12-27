@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Articus Maximus | Smile Khatri</title>
+  <meta name="description" content="Robot that sketches images with any pen or pencil. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/articus-maximus.html">
+  <meta property="og:title" content="Articus Maximus | Smile Khatri">
+  <meta property="og:description" content="Robot that sketches images with any pen or pencil. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>Articus Maximus</h1>
+          <p class="sum">A robot that carries out drawing instructions, built with three friends in our 1B term from EV3 parts. It was meant to help mechanical engineers share design ideas more clearly. Unlike a printer, it needs no cartridges: any pen or pencil works.</p>
+          <dl class="facts">
+          <div><dt>Context</dt><dd>1B term design project, team of 4</dd></div>
+          <div><dt>Budget</dt><dd>Under $100 CAD</dd></div>
+          <div><dt>My work</dt><dd>Base and y-axis design, assembly, user interface</dd></div>
+          <div><dt>Skills</dt><dd>CAD, 3D printing, RobotC</dd></div>
+          </dl>
+        </div>
+        <div class="shot"><img src="../assets/img/articus-render.webp" width="396" height="304" alt="Render of the Articus Maximus drawing robot"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Approach</h2>
+        <div>
+          <p>Our need statement: “a need exists to draw an image by moving a drawing instrument in the x, y, and z-axes while keeping production cost under $100 CAD.” We scoped the project, brainstormed, and chose the design approach together. Documented software and mechanical integration tests kept us on schedule.</p>
+          <div class="figs">
+          <figure style="--r:1.783;--w:624px">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="../assets/img/articus-drawing-still.webp">
+              <img src="../assets/img/articus-drawing.webp" width="624" height="350" alt="Animation of the robot drawing on paper" loading="lazy">
+            </picture>
+            <figcaption>The robot drawing</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Base and y-axis</h2>
+        <div>
+          <p>The frame is built from Tetrix Prime beams and connectors. The base doubles as the y-axis: a rack and pinion, driven by an EV3 motor, moves the sketching bed along two aluminum rods and a linear bearing.</p>
+          <p>The bed is laser-cut acrylic, glued to two custom fixtures that hold it to the bearing. The rack gears are 3D printed.</p>
+          <p>At first the racks weren’t perfectly parallel, which limited travel along the y-axis. I added slots to the bed so that each rack could be glued in accurately.</p>
+          <div class="figs">
+          <figure class="cad" style="--r:1.333;--w:560px">
+            <a href="../assets/img/articus-base-render.webp" data-zoom><img src="../assets/img/articus-base-render.webp" width="421" height="281" alt="Render of the base frame and clear sketching bed" loading="lazy"></a>
+            <figcaption>Base frame and sketching bed (motor and pinion not shown)</figcaption>
+          </figure>
+          <figure class="cad" style="--r:1.333;--w:560px">
+            <a href="../assets/img/articus-underside.webp" data-zoom><img src="../assets/img/articus-underside.webp" width="380" height="328" alt="Render of the underside showing rods, bearing and fixtures" loading="lazy"></a>
+            <figcaption>Underside, with the rods, bearing and mounting fixtures</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Integration and interface</h2>
+        <div>
+          <p>I helped assemble the frame, mounted the motors and proposed design fixes. The lesson was that integration is difficult: test early, and simple mistakes get caught before they become costly.</p>
+          <p>I also wrote the RobotC user interface that runs on the EV3 brick. The code is on GitHub at <a href="https://github.com/Miekale/ArticusMaximus">Miekale/ArticusMaximus</a>.</p>
+          <div class="figs">
+          <figure style="--r:1.0;--w:1000px">
+            <a href="../assets/img/nassar.webp" data-zoom><img src="../assets/img/nassar.webp" width="1000" height="1000" alt="Four stages from a portrait photo to a pen drawing" loading="lazy"></a>
+            <figcaption>From photo to pen: a sketch of <a href="https://www.linkedin.com/in/mohammed-nassar-phd-p-l-eng-views-posted-are-my-own-5b7682223/">Professor Nassar</a></figcaption>
+          </figure>
+          <figure style="--r:1.333;--w:1800px">
+            <a href="../assets/img/articus-group.webp" data-zoom><img src="../assets/img/articus-group.webp" srcset="../assets/img/articus-group-sm.webp 800w, ../assets/img/articus-group.webp 1800w" sizes="(max-width: 40rem) 92vw, 45vw" width="1800" height="1350" alt="Four students standing behind the robot and its drawings" loading="lazy"></a>
+            <figcaption>The team with the finished robot</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="server-tray.html"><span>Previous</span>APC Server Tray</a>
+      <a href="sweeping-robot.html"><span>Next</span>Sweeping Robot</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

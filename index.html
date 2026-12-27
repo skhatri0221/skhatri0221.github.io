@@ -1,61 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Smile Khatri">
-    <title>Smile's Portfolio</title>
-    <link rel="stylesheet" href="./css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smile Khatri | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical engineering projects by Smile Khatri, University of Waterloo: robotics, aircraft, sheet metal and CFD.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/">
+  <meta property="og:title" content="Smile Khatri | Mechanical Engineering Portfolio">
+  <meta property="og:description" content="Mechanical engineering projects by Smile Khatri, University of Waterloo: robotics, aircraft, sheet metal and CFD.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="home-body">
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <div class="container">
-            <!-- Hamburger Icon (Visible on small screens) -->
-            <div class="hamburger" id="hamburger-icon">
-                &#9776;
-            </div>
-            <ul id="navbar-links">
-                <li><a href="./index.html">Home</a></li>
-                <li><a href="./projects.html">Projects</a></li>
-            </ul>
-        </div>
-    </nav>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="./">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="./" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Home Section -->
-    <header id="home">
-        <section class="intro-container">
-            <img src="./img/graduation_pic_solo.jpg">
-            <div class="contact-info">
-                <h1>Hi there, I am Smile</h1>
-                <ul>
-                    <li><p>
-                        I am an undergrad studying mechanical engineering at the University of Waterloo. 
-                        I recently completed 2nd year and I am currently completing an internship at Atmose. 
-                        I am driven by tackling engineering problems by using first principles and simulations to guide product design.
-                        If you are interested in my work, feel free to reach out to me!
-                    </p></li>
+  <main id="main" class="wrap">
+    <section class="intro">
+      <h1>I design machines, then build them.</h1>
+      <p>I’m Smile, a mechanical engineering student at the University of Waterloo. I use first principles and simulation to guide product design.</p>
+    </section>
 
-                    <li>Full name: Smile Khatri</li>
-                    <li>Email: <a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a>
-                    </li>
-                    <li>Linkedin: <a href="https://www.linkedin.com/in/smilekhatri/" target="_blank">linkedin.com/in/smilekhatri</a>
-                    </li>
+    <section class="grid" aria-label="Projects">
+      <a class="card lead" href="projects/adaptive-gripper.html">
+        <span class="shot">
+          <img src="assets/img/gripper-assem.webp" width="569" height="540" alt="Render of a three-finger robot gripper with an aluminum palm">
+          <img class="built" src="assets/img/gripper-section-view.webp" width="774" height="642" alt="" loading="lazy">
+        </span>
+        <h2>Adaptive Gripper</h2>
+        <p>Three-finger robot gripper, sized for a 2.5&nbsp;kg payload</p>
+      </a>
+      <a class="card lead" href="projects/eclipse.html">
+        <span class="shot">
+          <img src="assets/img/eclipse-render.webp" width="765" height="382" alt="Render of the Eclipse fixed-wing RC plane">
+          <img class="built" src="assets/img/empennage-made.webp" srcset="assets/img/empennage-made-sm.webp 800w, assets/img/empennage-made.webp 1350w" sizes="(max-width: 60rem) 50vw, 45vw" width="1350" height="1800" alt="" loading="lazy">
+        </span>
+        <h2>Eclipse Fixed-Wing Plane</h2>
+        <p>RC aircraft: tail design, wing CFD and machined spars</p>
+      </a>
+      <a class="card" href="projects/pegasus.html">
+        <span class="shot">
+          <img src="assets/img/peg-render.webp" width="270" height="151" alt="Render of the Pegasus quadcopter" loading="lazy">
+          <img class="built" src="assets/img/warg-pic.webp" srcset="assets/img/warg-pic-sm.webp 800w, assets/img/warg-pic.webp 1800w" sizes="25vw" width="1800" height="1315" alt="" loading="lazy">
+        </span>
+        <h2>Pegasus</h2>
+        <p>10&nbsp;kg quadcopter that won its 2024 competition</p>
+      </a>
+      <a class="card" href="projects/server-tray.html">
+        <span class="shot">
+          <img src="assets/img/server-tray-render.webp" width="436" height="277" alt="Render of an H-shaped sheet metal server tray" loading="lazy">
+          <img class="built" src="assets/img/rack-front.webp" srcset="assets/img/rack-front-sm.webp 800w, assets/img/rack-front.webp 1350w" sizes="25vw" width="1350" height="1800" alt="" loading="lazy">
+        </span>
+        <h2>APC Server Tray</h2>
+        <p>Sheet metal tray rated for 60&nbsp;kg, now in use</p>
+      </a>
+      <a class="card" href="projects/articus-maximus.html">
+        <span class="shot">
+          <img src="assets/img/articus-render.webp" width="396" height="304" alt="Render of the Articus Maximus drawing robot" loading="lazy">
+          <img class="built" src="assets/img/articus-group.webp" srcset="assets/img/articus-group-sm.webp 800w, assets/img/articus-group.webp 1800w" sizes="25vw" width="1800" height="1350" alt="" loading="lazy">
+        </span>
+        <h2>Articus Maximus</h2>
+        <p>Robot that sketches images with any pen or pencil</p>
+      </a>
+      <a class="card" href="projects/sweeping-robot.html">
+        <span class="shot">
+          <img src="assets/img/sweeper-render.webp" width="667" height="477" alt="Render of the sweeping robot with its cover on" loading="lazy">
+          <img class="built" src="assets/img/sweeper-cover-on.webp" width="480" height="640" alt="" loading="lazy">
+        </span>
+        <h2>Sweeping Robot</h2>
+        <p>Bluetooth-driven floor sweeper with a snap-fit cover</p>
+      </a>
+    </section>
+  </main>
 
-                </ul>
-            </div>
-            
-        </section>
-    </header>
-
-    <!-- JavaScript to toggle the hamburger menu -->
-    <script>
-        const hamburgerIcon = document.getElementById('hamburger-icon');
-        const navbarLinks = document.getElementById('navbar-links');
-
-        hamburgerIcon.addEventListener('click', function() {
-            navbarLinks.classList.toggle('active');
-        });
-    </script>
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>

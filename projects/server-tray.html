@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APC Server Tray | Smile Khatri</title>
+  <meta name="description" content="Sheet metal tray rated for 60 kg, now in use. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/server-tray.html">
+  <meta property="og:title" content="APC Server Tray | Smile Khatri">
+  <meta property="og:description" content="Sheet metal tray rated for 60 kg, now in use. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>APC Server Tray</h1>
+          <p class="sum">At Borrum Energy Solutions I was asked to design a tray to mount the work servers inside an <a href="https://www.apc.com/ca/en/product/AR3100/apc-netshelter-sx-server-rack-enclosure-42u-black-1991h-x-600w-x-1070d-mm/">APC server rack</a> donated to the office. Each tray had to support up to 60&nbsp;kg. It is not a commercial product.</p>
+          <dl class="facts">
+          <div><dt>Context</dt><dd>Co-op, Borrum Energy Solutions</dd></div>
+          <div><dt>Load</dt><dd>60&nbsp;kg per tray</dd></div>
+          <div><dt>Safety factor</dt><dd>2.5</dd></div>
+          <div><dt>Material</dt><dd>1/8&nbsp;in 44W steel</dd></div>
+          <div><dt>Skills</dt><dd>CAD, FEA, materials selection</dd></div>
+          </dl>
+        </div>
+        <div class="shot"><img src="../assets/img/server-tray-render.webp" width="436" height="277" alt="Render of an H-shaped sheet metal server tray"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Design and analysis</h2>
+        <div>
+          <ul>
+            <li>Took dimensions by measuring the office rack and researching the model.</li>
+            <li>Designed the tray with SolidWorks sheet metal tools and produced the manufacturing drawing.</li>
+            <li>Performed hand calculations and verified the stresses with Ansys FEA.</li>
+            <li>Chose 1/8&nbsp;in 44W steel for its lower cost and greater strength, based on quotes and the stress analysis.</li>
+            <li>Added side flanges along the length to minimize deflection, and reached a safety factor of 2.5.</li>
+          </ul>
+          <div class="figs">
+          <figure style="--r:1.78;--w:988px">
+            <a href="../assets/img/server-tray-sim.webp" data-zoom><img src="../assets/img/server-tray-sim.webp" width="988" height="555" alt="Ansys von Mises stress plot of the tray" loading="lazy"></a>
+            <figcaption>Equivalent (von Mises) stress in Ansys</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Manufacture and install</h2>
+        <div>
+          <p>I worked with the supplier to get the tray made and resolved their questions about the drawing. The trays are installed and holding servers.</p>
+          <div class="figs">
+          <figure style="--r:0.669;--w:366px">
+            <a href="../assets/img/tray-top.webp" data-zoom><img src="../assets/img/tray-top.webp" width="366" height="547" alt="Steel tray installed in the empty rack, seen from above" loading="lazy"></a>
+            <figcaption>Tray installed in the rack</figcaption>
+          </figure>
+          <figure style="--r:0.75;--w:410px">
+            <a href="../assets/img/rack-front.webp" data-zoom><img src="../assets/img/rack-front.webp" srcset="../assets/img/rack-front-sm.webp 800w, ../assets/img/rack-front.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="Front of the rack loaded with servers" loading="lazy"></a>
+            <figcaption>The rack in use</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="pegasus.html"><span>Previous</span>Pegasus</a>
+      <a href="articus-maximus.html"><span>Next</span>Articus Maximus</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
