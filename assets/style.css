@@ -50,8 +50,8 @@ li::marker { color: var(--accent); }
 
 /* Home */
 .intro { padding: clamp(1.5rem, 4vw, 3.5rem) 0 clamp(2rem, 4vw, 3.25rem); }
-.intro h1 { max-width: 19ch; }
-.intro p { max-width: 58ch; margin: 1.25rem 0 0; font-size: 1.1875rem; color: var(--muted); }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }  /* for screen readers and search */
+.intro p { max-width: 50ch; margin: 0; font-size: clamp(1.25rem, 2vw, 1.5rem); line-height: 1.5; }
 .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2.5rem 1.25rem; }
 .card { grid-column: span 4; color: inherit; text-decoration: none; }
 .shot { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--tile); border-radius: 6px; overflow: hidden; }
