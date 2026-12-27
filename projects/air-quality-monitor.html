@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Air Quality Monitor | Smile Khatri</title>
+  <meta name="description" content="Desktop sensor with a custom PCB and enclosure. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/air-quality-monitor.html">
+  <meta property="og:title" content="Air Quality Monitor | Smile Khatri">
+  <meta property="og:description" content="Desktop sensor with a custom PCB and enclosure. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>Air Quality Monitor</h1>
+          <p class="sum">At Atmose, a Canadian startup developing a miniature air sensor, I worked on detecting particles under 100 nm. That inspired me to build my own hardware to track the air quality in my room, and to get experience in product development and sensor integration.</p>
+          <dl class="facts">
+          <div><dt>Context</dt><dd>Personal project</dd></div>
+          <div><dt>Measures</dt><dd>Particulates, CO₂, VOCs, temperature, humidity</dd></div>
+          <div><dt>Controller</dt><dd>ESP32</dd></div>
+          <div><dt>Skills</dt><dd>SolidWorks, enclosures, PCB design, firmware</dd></div>
+          </dl>
+        </div>
+        <div class="shot cad"><img src="../assets/img/aq-08.webp" width="406" height="345" alt="Small white box with a screen showing air quality readings"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Sensors and electronics</h2>
+        <div>
+          <div class="table"><table>
+            <thead><tr><th scope="col">Sensor</th><th scope="col">Function</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">PMS5003</th><td>Particulate matter, such as perfume sprays and aerosols</td></tr>
+              <tr><th scope="row">SCD41</th><td>Compact CO₂ sensor that also reads temperature and humidity</td></tr>
+              <tr><th scope="row">SGP40</th><td>Volatile organic compounds, such as cooking emissions</td></tr>
+            </tbody>
+          </table></div>
+          <p>I drew the schematic in KiCad around an ESP32 DevKitC, which solders straight into a custom breakout board and is smaller than an Arduino. A 5&nbsp;V wall adapter means no batteries to replace, and the ESP32’s 3.3&nbsp;V pin powers the smaller sensors. Readings show on a 2-inch LCD.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:1.918;--w:880px">
+            <a href="../assets/img/aq-01.webp" data-zoom><img src="../assets/img/aq-01.webp" srcset="../assets/img/aq-01-sm.webp 800w, ../assets/img/aq-01.webp 1030w" sizes="(max-width: 40rem) 92vw, 45vw" width="1030" height="537" alt="KiCad schematic of the monitor" loading="lazy"></a>
+            <figcaption>Project schematic</figcaption>
+          </figure>
+          </div>
+          <p>This was my first PCB: a simple two-layer breakout board that cuts down on wiring, made by JLCPCB. I soldered on the header pins and connected every component to check it before final assembly.</p>
+          <div class="figs">
+          <figure style="--r:0.430;--w:228px">
+            <a href="../assets/img/aq-02.webp" data-zoom><img src="../assets/img/aq-02.webp" width="342" height="796" alt="PCB layout in KiCad" loading="lazy"></a>
+            <figcaption>Board layout</figcaption>
+          </figure>
+          <figure style="--r:0.441;--w:235px">
+            <a href="../assets/img/aq-03.webp" data-zoom><img src="../assets/img/aq-03.webp" width="256" height="580" alt="The manufactured green PCB" loading="lazy"></a>
+            <figcaption>Manufactured board</figcaption>
+          </figure>
+          <figure style="--r:0.784;--w:417px">
+            <a href="../assets/img/aq-04.webp" data-zoom><img src="../assets/img/aq-04.webp" width="435" height="555" alt="Components wired to the board with the LCD running" loading="lazy"></a>
+            <figcaption>Everything connected before assembly</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Firmware</h2>
+        <div>
+          <p>I wrote the firmware in PlatformIO with an object-oriented structure, relying heavily on ChatGPT for syntax and code generation. The main challenges were fixing issues in the generated code and organizing the header and source files for PlatformIO. Calibration uses the software built into the sensor boards.</p>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Enclosure</h2>
+        <div>
+          <p>Every part is 3D printed, so I kept the design simple and focused on three things:</p>
+          <ul>
+            <li>a compact shape</li>
+            <li>no exposed screws</li>
+            <li>an LCD that sits close to flush with the top face</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:1.136;--w:350px">
+            <a href="../assets/img/aq-05.webp" data-zoom><img src="../assets/img/aq-05.webp" width="250" height="220" alt="CAD model of the closed enclosure" loading="lazy"></a>
+            <figcaption>Enclosure assembly</figcaption>
+          </figure>
+          <figure class="chart" style="--r:0.971;--w:299px">
+            <a href="../assets/img/aq-06.webp" data-zoom><img src="../assets/img/aq-06.webp" width="502" height="517" alt="Exploded view with top cover, LCD mount and base plate labeled" loading="lazy"></a>
+            <figcaption>Exploded view</figcaption>
+          </figure>
+          </div>
+          <div class="figs">
+          <figure class="chart" style="--r:0.944;--w:365px">
+            <a href="../assets/img/aq-07.webp" data-zoom><img src="../assets/img/aq-07.webp" width="553" height="586" alt="CAD view of the LCD mounting adapter" loading="lazy"></a>
+            <figcaption>LCD mounting adapter</figcaption>
+          </figure>
+          <figure class="chart" style="--r:1.333;--w:515px">
+            <a href="../assets/img/aq-09.webp" data-zoom><img src="../assets/img/aq-09.webp" width="577" height="433" alt="Open enclosure with wiring and LCD mount visible" loading="lazy"></a>
+            <figcaption>Inside the finished monitor</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Results</h2>
+        <div>
+          <p>I had no aerosol lab to validate accuracy, so I ran simple tests: blowing on the sensor to see CO₂ change, and spraying room freshener to trigger the PMS5003. The project taught me a lot about the nuances behind product design.</p>
+          <h3>What I’d improve</h3>
+          <ul>
+            <li>Put the sensor chips directly on the custom PCB to reduce wiring and size.</li>
+            <li>Use a bare ESP32 chip in place of the DevKitC to drop unused pins and shrink the footprint.</li>
+            <li>Make the design less boxy.</li>
+            <li>Stop LED light leaking through the enclosure, which is noticeable in the dark.</li>
+            <li>Calibrate against lab-grade equipment.</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="parallel-scara.html"><span>Previous</span>Parallel SCARA</a>
+      <a href="autokiosk-window.html"><span>Next</span>Autokiosk Window</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

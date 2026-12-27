@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venturi Flow Meter | Smile Khatri</title>
+  <meta name="description" content="Compact flow meter for an aerosol sensor at Atmose. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/venturi-flow-meter.html">
+  <meta property="og:title" content="Venturi Flow Meter | Smile Khatri">
+  <meta property="og:description" content="Compact flow meter for an aerosol sensor at Atmose. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>Venturi Flow Meter</h1>
+          <p class="sum">Atmose needed a compact way to measure flow rate in its <a href="https://www.atmose.ca/ambient-ultrafine-monitor">Ambient Ultrafine Monitor</a>, an aerosol sensor then in development. I designed, modeled and tested a venturi meter for it.</p>
+          <dl class="facts">
+          <div><dt>Context</dt><dd>Internship, Atmose LTD</dd></div>
+          <div><dt>Flow range</dt><dd>0.6 to 1.7 L/min tested</dd></div>
+          <div><dt>Repeatability</dt><dd>10–15%</dd></div>
+          <div><dt>Skills</dt><dd>SolidWorks, fluid mechanics, CFD, testing</dd></div>
+          </dl>
+        </div>
+        <div class="shot cad small"><img src="../assets/img/venturi-tube.webp" width="327" height="96" alt="Resin-printed venturi tube with two pressure ports"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Choosing a sensor</h2>
+        <div>
+          <p>I compared orifices, venturi meters and laminar flow elements, and narrowed it down to a venturi. The main reason was the flow regime: well below Re = 1000, so highly laminar. Existing orifice standards mostly cover turbulent flow in pipes larger than 2&nbsp;in, and this pipe was 0.19&nbsp;in.</p>
+          <p>The prototype was SLA printed in standard resin to make it airtight.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:2.625;--w:588px">
+            <a href="../assets/img/venturi-01.webp" data-zoom><img src="../assets/img/venturi-01.webp" width="420" height="160" alt="Labeled cross-section of the venturi tube" loading="lazy"></a>
+            <figcaption>Cross-section of the venturi tube in SolidWorks</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Analytical characterization</h2>
+        <div>
+          <p>I compared several ways of estimating the pressure drop. I hadn’t taken a fluids course yet, so I started with Bernoulli’s equation. It assumes inviscid flow, which doesn’t hold in a pipe, and that shows in its gap from the OpenFOAM CFD results.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:1.604;--w:517px">
+            <a href="../assets/img/venturi-02.webp" data-zoom><img src="../assets/img/venturi-02.webp" width="369" height="230" alt="Chart of pressure drop against flow rate for Bernoulli and OpenFOAM" loading="lazy"></a>
+            <figcaption>Pressure drop against flow rate: Bernoulli compared with OpenFOAM</figcaption>
+          </figure>
+          </div>
+          <p>I also applied published research on venturi tubes in the laminar regime to this tube size.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:1.954;--w:880px">
+            <a href="../assets/img/venturi-03.webp" data-zoom><img src="../assets/img/venturi-03.webp" srcset="../assets/img/venturi-03-sm.webp 800w, ../assets/img/venturi-03.webp 1198w" sizes="(max-width: 40rem) 92vw, 45vw" width="1198" height="613" alt="Spreadsheet of venturi calculations" loading="lazy"></a>
+            <figcaption>Calculation sheet</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Testing</h2>
+        <div>
+          <p>I built a test matrix of tubes with different nozzle angles and throat diameters, to find the most repeatable configuration. Vacuum pump power sets the flow rate, and a Gilibrator verifies it.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:1.832;--w:880px">
+            <a href="../assets/img/venturi-04.webp" data-zoom><img src="../assets/img/venturi-04.webp" width="914" height="499" alt="Test setup with pump, venturi tube, filter and Gilibrator labeled" loading="lazy"></a>
+            <figcaption>Test setup. The main PCB is removed for confidentiality.</figcaption>
+          </figure>
+          </div>
+          <p>These results are for one configuration, “C”, across two printed samples:</p>
+          <ul>
+            <li>10–15% repeatability from 0.6 to 1.7 L/min.</li>
+            <li>20–40% error against a research paper by Hollingshead, growing with flow rate. The likely cause is the pressure ports disturbing the local flow.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:1.540;--w:595px">
+            <a href="../assets/img/venturi-05.webp" data-zoom><img src="../assets/img/venturi-05.webp" width="425" height="276" alt="Chart of pressure drop against flow rate for Hollingshead and samples C1 and C2" loading="lazy"></a>
+            <figcaption>Measured pressure drop for samples C1 and C2 against Hollingshead</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="houston-drone.html"><span>Previous</span>Houston Drone</a>
+      <a href="sketching-robot.html"><span>Next</span>Sketching Robot</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

@@ -53,15 +53,14 @@ li::marker { color: var(--accent); }
 .intro h1 { max-width: 19ch; }
 .intro p { max-width: 58ch; margin: 1.25rem 0 0; font-size: 1.1875rem; color: var(--muted); }
 .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2.5rem 1.25rem; }
-.card { grid-column: span 3; color: inherit; text-decoration: none; }
-.card.lead { grid-column: span 6; }
-.shot { position: relative; display: block; aspect-ratio: 1; background: var(--tile); border-radius: 6px; overflow: hidden; }
-.lead .shot { aspect-ratio: 4 / 3; }
-.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 11%; }
-.lead .shot img { padding: 7%; }
+.card { grid-column: span 4; color: inherit; text-decoration: none; }
+.shot { position: relative; display: block; aspect-ratio: 4 / 3; background: var(--tile); border-radius: 6px; overflow: hidden; }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 8%; }
+.shot.cad img:not(.built) { mix-blend-mode: multiply; }  /* hides a render's white background */
+.shot.photo img { object-fit: cover; padding: 0; }
+.card .tall img { object-position: 50% 62%; }
 .shot .built { object-fit: cover; padding: 0 !important; opacity: 0; transition: opacity .3s; }
 .card h2 { margin: 1rem 0 .3rem; font-size: 1.25rem; }
-.lead h2 { font-size: 1.625rem; }
 .card p { margin: 0; color: var(--muted); line-height: 1.45; }
 .card:hover h2 { color: var(--accent); }
 @media (hover: hover) { .card:hover .built { opacity: 1; } }
@@ -70,14 +69,15 @@ li::marker { color: var(--accent); }
 /* Project pages */
 .p-head { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-top: 1.5rem; }
 .p-head .sum { font-size: 1.1875rem; margin: 1.25rem 0 1.75rem; }
-.p-head .shot { aspect-ratio: 4 / 3; }
-.p-head .shot img { padding: 8%; }
-.p-head .small img { padding: 18%; }
+/* Low-resolution and portrait images sit inside the frame rather than filling it */
+.p-head .small img { object-fit: contain; padding: 14%; }
+.p-head .tall img { object-fit: contain; }
 .facts { margin: 0; }
 .facts div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--line); }
 .facts dt { color: var(--muted); }
 .facts dd { margin: 0; font-weight: 500; }
 .sec { display: grid; grid-template-columns: 3fr 9fr; gap: 1rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(3.5rem, 7vw, 5.5rem); }
+.sec > div { min-width: 0; }  /* lets wide tables scroll on phones */
 .sec > div > p, .sec > div > ul { max-width: 68ch; }
 
 /* Rows of figures share one height: --r is each image's width / height */
@@ -89,7 +89,15 @@ figure img { width: 100%; border-radius: 6px; }
 figure.cad img { background: var(--tile); object-fit: contain; aspect-ratio: 4 / 3; padding: 8%; }
 figure.chart img { border: 1px solid var(--line); }
 figcaption { margin-top: .6rem; font-size: .9375rem; line-height: 1.45; color: var(--muted); max-width: 60ch; }
-.diagram { width: 100%; max-width: 560px; height: auto; font: 500 15px var(--font); }
+.video iframe, .video video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; background: var(--ink); }
+.sec h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
+.figs + p, .figs + ul, .table + p { margin-top: 2rem; }
+
+.table { overflow-x: auto; margin: 0 0 1.5rem; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; line-height: 1.4; }
+th, td { text-align: left; vertical-align: top; padding: .6rem 1.25rem .6rem 0; border-top: 1px solid var(--line); font-weight: 400; }
+thead th { border-top: 0; color: var(--muted); font-size: .9375rem; }
+tbody th { font-weight: 500; }
 
 .pager { display: flex; justify-content: space-between; gap: 2rem; margin-top: clamp(4rem, 8vw, 6rem); }
 .pager a { color: var(--ink); text-decoration: none; font-size: 1.25rem; font-weight: 600; }
@@ -102,8 +110,9 @@ figcaption { margin-top: .6rem; font-size: .9375rem; line-height: 1.45; color: v
 .about .lede { font-size: 1.25rem; margin-top: 1.5rem; max-width: 52ch; }
 .about img { border-radius: 6px; }
 .job { padding: 1.25rem 0; border-top: 1px solid var(--line); }
-.job h3 { font-size: 1.25rem; margin-bottom: .35rem; }
-.job p { margin: 0; max-width: 62ch; }
+.job h3 { margin: 0 0 .25rem; }
+.job .meta { margin-bottom: .75rem; color: var(--muted); }
+.job ul { margin: 0; max-width: 66ch; }
 
 /* Enlarged image */
 dialog { border: 0; padding: 0; margin: auto; max-width: 94vw; max-height: 94vh; background: #fff; border-radius: 6px; }
@@ -117,10 +126,7 @@ dialog button { position: absolute; right: .6rem; bottom: .5rem; font: 500 1rem 
   .p-head, .sec { grid-template-columns: 1fr; }
 }
 @media (max-width: 40rem) {
-  .card.lead { grid-column: span 12; }
-  .grid { gap: 2rem 1rem; }
-  .card h2 { font-size: 1.125rem; }
-  .card p { font-size: 1rem; }
+  .card { grid-column: span 12; }
   .about { grid-template-columns: 1fr; }
   figure { flex: 1 1 100%; }
 }

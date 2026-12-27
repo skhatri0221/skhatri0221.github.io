@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eclipse Fixed-Wing Plane | Smile Khatri</title>
-  <meta name="description" content="RC aircraft: tail design, wing CFD and machined spars. A project by Smile Khatri.">
+  <title>Project Eclipse | Smile Khatri</title>
+  <meta name="description" content="RC plane: tail design, CFD, and a hard first flight. A project by Smile Khatri.">
   <meta name="author" content="Smile Khatri">
   <link rel="canonical" href="https://skhatri0221.github.io/projects/eclipse.html">
-  <meta property="og:title" content="Eclipse Fixed-Wing Plane | Smile Khatri">
-  <meta property="og:description" content="RC aircraft: tail design, wing CFD and machined spars. A project by Smile Khatri.">
+  <meta property="og:title" content="Project Eclipse | Smile Khatri">
+  <meta property="og:description" content="RC plane: tail design, CFD, and a hard first flight. A project by Smile Khatri.">
   <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,40 +33,34 @@
     <article>
       <div class="p-head">
         <div>
-          <h1>Eclipse Fixed-Wing Plane</h1>
-          <p class="sum">An RC plane designed by the Waterloo Aerial Robotics Group (WARG) to teach members about fixed-wing aircraft. As a mechanical lead, I drove the empennage design, the machining, and the CFD that guided control surface dimensions and servo selection.</p>
+          <h1>Project Eclipse</h1>
+          <p class="sum">An RC plane built with the Waterloo Aerial Robotics Group. I led the high-level mechanical design and integration, designed the tail, machined the frame, and ran CFD to evaluate control surface dimensions and servo selection.</p>
           <dl class="facts">
-          <div><dt>Role</dt><dd>Mechanical lead, WARG</dd></div>
-          <div><dt>Empennage</dt><dd>332&nbsp;g, mounts with 2 × M3 bolts</dd></div>
-          <div><dt>Cruise speed</dt><dd>25&nbsp;m/s</dd></div>
-          <div><dt>Airfoil</dt><dd>NACA 4412</dd></div>
-          <div><dt>Skills</dt><dd>CAD, CFD, machining, project management</dd></div>
+          <div><dt>Role</dt><dd>Mechanical lead, CFD engineer</dd></div>
+          <div><dt>Team</dt><dd>Waterloo Aerial Robotics Group</dd></div>
+          <div><dt>Airfoil</dt><dd>NACA 4412 at 25&nbsp;m/s</dd></div>
+          <div><dt>Outcome</dt><dd>Fully built, crashed on takeoff</dd></div>
+          <div><dt>Skills</dt><dd>SolidWorks, CFD, machining</dd></div>
           </dl>
         </div>
-        <div class="shot"><img src="../assets/img/eclipse-render.webp" width="765" height="382" alt="Render of the Eclipse fixed-wing RC plane"></div>
+        <div class="shot cad"><img src="../assets/img/eclipse-render.webp" width="765" height="382" alt="Render of the Eclipse fixed-wing RC plane"></div>
       </div>
 
       <section class="sec">
         <h2>Empennage</h2>
         <div>
           <ul>
-            <li>Designed a lightweight tail in SolidWorks from carbon fiber rod, aluminum sheet, balsa sheet, heat-shrink wrap and 3D printed control surfaces.</li>
-            <li>Toleranced the ribs for laser-cut balsa and the control surfaces for 3D printing.</li>
-            <li>Simplified the mount so that only two M3 bolts hold it to the tail boom.</li>
-            <li>Final weight: 332&nbsp;g.</li>
+            <li>Designed the horizontal and vertical stabilizers from laser-cut balsa, carbon fiber rod and wooden dowels.</li>
+            <li>Limited the control surfaces to 25° to mitigate flow separation.</li>
+            <li>Used 9&nbsp;g servos to actuate the elevator and rudder.</li>
+            <li>Covered the structure in heat-shrink Ultrakote film.</li>
           </ul>
           <div class="figs">
-          <figure class="cad" style="--r:1.333;--w:714px">
+          <figure class="cad" style="--r:1.333;--w:563px">
             <a href="../assets/img/eclipse-empennage.webp" data-zoom><img src="../assets/img/eclipse-empennage.webp" width="714" height="512" alt="Render of the tail showing balsa ribs and servos" loading="lazy"></a>
-            <figcaption>Tail structure with ribs and servos exposed</figcaption>
+            <figcaption>Tail structure</figcaption>
           </figure>
-          <figure style="--r:1.414;--w:707px">
-            <a href="../assets/img/empennage-mount.webp" data-zoom><img src="../assets/img/empennage-mount.webp" width="707" height="500" alt="CAD close-up of the tail boom joint" loading="lazy"></a>
-            <figcaption>Mounting joint at the tail boom</figcaption>
-          </figure>
-          </div>
-          <div class="figs">
-          <figure style="--r:0.75;--w:460px">
+          <figure style="--r:0.750;--w:317px">
             <a href="../assets/img/empennage-made.webp" data-zoom><img src="../assets/img/empennage-made.webp" srcset="../assets/img/empennage-made-sm.webp 800w, ../assets/img/empennage-made.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="The finished tail standing on a workbench" loading="lazy"></a>
             <figcaption>The finished empennage</figcaption>
           </figure>
@@ -75,48 +69,75 @@
       </section>
 
       <section class="sec">
-        <h2>Machining</h2>
+        <h2>Wing frame and machining</h2>
         <div>
           <ul>
-            <li>Machined the wing spars on a mill, with weight-saving slots in the top and bottom faces.</li>
-            <li>Trained team members to run the mill and read mechanical drawings.</li>
+            <li>Created drawings and trained members to mill an aluminum box tube.</li>
+            <li>Drilled bolt holes, faced the ends, and cut slots to reduce weight.</li>
           </ul>
           <div class="figs">
-          <figure style="--r:0.75;--w:460px">
+          <figure style="--r:0.750;--w:450px">
             <a href="../assets/img/eclipse-spar.webp" data-zoom><img src="../assets/img/eclipse-spar.webp" srcset="../assets/img/eclipse-spar-sm.webp 800w, ../assets/img/eclipse-spar.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="Two milled aluminum wing spars beside their drawing" loading="lazy"></a>
-            <figcaption>Milled wing spars beside the part drawing</figcaption>
+            <figcaption>Milled wing spars beside the drawing</figcaption>
           </figure>
           </div>
         </div>
       </section>
 
       <section class="sec">
-        <h2>CFD and analysis</h2>
+        <h2>Performance model</h2>
         <div>
-          <ul>
-            <li>Characterized the NACA 4412 airfoil in XFLR5 (low fidelity) and Ansys (high fidelity) to set the wingspan, mean chord and 25&nbsp;m/s cruise speed.</li>
-            <li>Built a parametric Excel calculator for stall speed, current draw, expected range and lift, driven by speed, airfoil and other inputs.</li>
-            <li>Located the pitot tube on the wing where the stagnation point, boundary layer and accelerated flow disturb the airspeed reading least.</li>
-          </ul>
+          <p>I built a master calculator for range, maximum speed, cruise speed, cruise lift and other parameters, based on the lift and drag curves, wing dimensions and aircraft weight.</p>
           <div class="figs">
-          <figure style="--r:1.757;--w:1432px">
+          <figure class="chart" style="--r:3.154;--w:880px">
+            <a href="../assets/img/eclipse-04.webp" data-zoom><img src="../assets/img/eclipse-04.webp" srcset="../assets/img/eclipse-04-sm.webp 800w, ../assets/img/eclipse-04.webp 1684w" sizes="(max-width: 40rem) 92vw, 45vw" width="1684" height="534" alt="Spreadsheet of aircraft performance calculations" loading="lazy"></a>
+            <figcaption>The aircraft calculator</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>CFD analysis</h2>
+        <div>
+          <p>I characterized the NACA 4412 airfoil at 25&nbsp;m/s and compared Ansys Fluent with XFLR5, a panel-based method. Ansys reported more drag, which makes sense because it captures skin friction more accurately.</p>
+          <div class="figs">
+          <figure style="--r:1.757;--w:880px">
             <a href="../assets/img/ansys-wing-sim.webp" data-zoom><img src="../assets/img/ansys-wing-sim.webp" srcset="../assets/img/ansys-wing-sim-sm.webp 800w, ../assets/img/ansys-wing-sim.webp 1432w" sizes="(max-width: 40rem) 92vw, 45vw" width="1432" height="815" alt="Ansys velocity contour around the airfoil" loading="lazy"></a>
             <figcaption>Ansys velocity field around the airfoil</figcaption>
           </figure>
           </div>
           <div class="figs">
-          <figure class="chart" style="--r:0.767;--w:346px">
-            <a href="../assets/img/eclipse-lift-drag-chart.webp" data-zoom><img src="../assets/img/eclipse-lift-drag-chart.webp" width="346" height="451" alt="Charts of lift and drag coefficient against angle of attack, Ansys and XFLR5" loading="lazy"></a>
+          <figure class="chart" style="--r:0.767;--w:460px">
+            <a href="../assets/img/eclipse-lift-drag-chart.webp" data-zoom><img src="../assets/img/eclipse-lift-drag-chart.webp" width="346" height="451" alt="Charts of lift and drag coefficient against angle of attack" loading="lazy"></a>
             <figcaption>Lift and drag coefficients against angle of attack: Ansys compared with XFLR5</figcaption>
           </figure>
           </div>
         </div>
       </section>
+
+      <section class="sec">
+        <h2>First flight</h2>
+        <div>
+          <p>The aircraft was fully built, but it failed to take off. It pitched up aggressively, then nose-dived.</p>
+          <div class="figs">
+          <figure class="video" style="--r:1.779;--w:720px">
+            <video src="../assets/video/eclipse-flight.mp4" poster="../assets/img/eclipse-07.webp" controls muted playsinline preload="none"></video>
+            <figcaption>The takeoff attempt (no sound)</figcaption>
+          </figure>
+          </div>
+          <h3>What I learned</h3>
+          <ul>
+            <li>Checking the center of gravity in CAD isn’t always enough. It needs a proper verification process, better than balancing by feel, and should sit within a third of the wing chord, not half.</li>
+            <li>The empennage was too small to counter the aggressive pitch.</li>
+          </ul>
+        </div>
+      </section>
     </article>
 
     <nav class="pager" aria-label="More projects">
-      <a href="adaptive-gripper.html"><span>Previous</span>Adaptive Gripper</a>
-      <a href="pegasus.html"><span>Next</span>Pegasus</a>
+      <a href="autokiosk-window.html"><span>Previous</span>Autokiosk Window</a>
+      <a href="pegasus.html"><span>Next</span>Project Pegasus</a>
     </nav>
   </main>
 

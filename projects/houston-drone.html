@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Houston Drone | Smile Khatri</title>
+  <meta name="description" content="Sheet metal landing gear and hardware for a test drone. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/houston-drone.html">
+  <meta property="og:title" content="Houston Drone | Smile Khatri">
+  <meta property="og:description" content="Sheet metal landing gear and hardware for a test drone. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>Houston Drone</h1>
+          <p class="sum">Houston is a small drone the Waterloo Aerial Robotics Group uses to test autonomous scripts and vision before they run on more expensive airframes. These are my contributions.</p>
+          <dl class="facts">
+          <div><dt>Role</dt><dd>Mechanical lead, mechanical designer</dd></div>
+          <div><dt>Team</dt><dd>Waterloo Aerial Robotics Group</dd></div>
+          <div><dt>Material</dt><dd>5052 aluminum landing gear</dd></div>
+          <div><dt>Skills</dt><dd>Sheet metal, FEA, machining, 3D printing</dd></div>
+          </dl>
+        </div>
+        <div class="shot photo small"><img src="../assets/img/houston-01.webp" width="300" height="232" alt="Small drone standing on sheet metal landing gear on a workbench"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Sheet metal landing gear</h2>
+        <div>
+          <p>The off-the-shelf frame had no room for a Raspberry Pi, Jetson and other autonomy hardware, and no landing gear that could absorb landing shock.</p>
+          <ul>
+            <li>Designed a landing gear in 5052 aluminum sheet metal.</li>
+            <li>Procured water-jet parts and bent them on a manual brake.</li>
+          </ul>
+          <div class="figs">
+          <figure style="--r:1.974;--w:857px">
+            <a href="../assets/img/houston-02.webp" data-zoom><img src="../assets/img/houston-02.webp" width="612" height="310" alt="FEA stress plot of the landing gear" loading="lazy"></a>
+            <figcaption>FEA of version 2, with a wider base to stop the drone tipping over</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Machined spacers</h2>
+        <div>
+          <p>A Raspberry Pi shield board came off in flight because of heavy vibration, and no off-the-shelf standoff was the right length.</p>
+          <ul>
+            <li>Machined aluminum spacers to bolt the Raspberry Pi and shield together.</li>
+            <li>Used medium-strength threadlocker.</li>
+          </ul>
+          <div class="figs">
+          <figure style="--r:0.750;--w:440px">
+            <a href="../assets/img/houston-03.webp" data-zoom><img src="../assets/img/houston-03.webp" srcset="../assets/img/houston-03-sm.webp 800w, ../assets/img/houston-03.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="Raspberry Pi and shield joined by metal spacers" loading="lazy"></a>
+            <figcaption>Spacers fitted to the boards</figcaption>
+          </figure>
+          <figure style="--r:0.750;--w:440px">
+            <a href="../assets/img/houston-04.webp" data-zoom><img src="../assets/img/houston-04.webp" srcset="../assets/img/houston-04-sm.webp 800w, ../assets/img/houston-04.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="Machined spacers lying on their drawing" loading="lazy"></a>
+            <figcaption>Machined spacers and drawing</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Propeller guards</h2>
+        <div>
+          <p>We needed to fly a small drone indoors to clear paper airplanes off window sills, without the propellers hitting anything. I 3D printed guards that keep the props from striking the wall.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:1.176;--w:313px">
+            <a href="../assets/img/houston-05.webp" data-zoom><img src="../assets/img/houston-05.webp" width="434" height="369" alt="CAD of a propeller guard around a propeller" loading="lazy"></a>
+            <figcaption>Propeller guard in CAD</figcaption>
+          </figure>
+          <figure style="--r:1.768;--w:470px">
+            <a href="../assets/img/houston-06.webp" data-zoom><img src="../assets/img/houston-06.webp" width="336" height="190" alt="Drone with guards flying beside a window sill" loading="lazy"></a>
+            <figcaption>Clearing paper airplanes</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="pegasus.html"><span>Previous</span>Project Pegasus</a>
+      <a href="venturi-flow-meter.html"><span>Next</span>Venturi Flow Meter</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

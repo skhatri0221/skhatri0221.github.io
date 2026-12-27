@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autokiosk Window | Smile Khatri</title>
+  <meta name="description" content="Production window for Zipline, 60% faster to install. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/autokiosk-window.html">
+  <meta property="og:title" content="Autokiosk Window | Smile Khatri">
+  <meta property="og:description" content="Production window for Zipline, 60% faster to install. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>Autokiosk Window</h1>
+          <p class="sum">When I started my internship at Zipline, its newest hardware, the Dropbox (formerly Autokiosk or Zipping Point), was missing a front window. Debris was causing failures in the field, so window prototypes were needed quickly.</p>
+          <dl class="facts">
+          <div><dt>Context</dt><dd>Internship, Zipline</dd></div>
+          <div><dt>Result</dt><dd>60% less install time</dd></div>
+          <div><dt>Status</dt><dd>In production</dd></div>
+          <div><dt>Skills</dt><dd>Siemens NX, sheet metal, thermoforming, sourcing</dd></div>
+          </dl>
+        </div>
+        <div class="shot photo tall"><img src="../assets/img/kiosk-11.webp" width="508" height="814" alt="Zipline drone delivery kiosk with a clear front window standing in a park"></div>
+      </div>
+
+      <section class="sec">
+        <h2>Problem</h2>
+        <div>
+          <p>This older generation of the Dropbox shows where the window goes.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:0.705;--w:423px">
+            <a href="../assets/img/kiosk-01.webp" data-zoom><img src="../assets/img/kiosk-01.webp" width="399" height="566" alt="Older kiosk with an arrow pointing at its window" loading="lazy"></a>
+            <figcaption>An older Dropbox, with its window</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Prototyping large parts quickly</h2>
+        <div>
+          <p>The team was looking at drape forming polycarbonate over a fixture with heat. My first task was to prototype a jig and find the best forming settings.</p>
+          <ul>
+            <li>Designed a laser-cut fixture with interlocking features in Siemens NX.</li>
+            <li>Sourced water-jet polycarbonate sheets from SendCutSend and formed them in a large oven, running a design of experiments (DOE) to tune temperature and holding time. The plastic softens and deforms at its glass transition.</li>
+            <li>Formed sheets that were installed in the field to prevent dust-related failures.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:1.841;--w:497px">
+            <a href="../assets/img/kiosk-02.webp" data-zoom><img src="../assets/img/kiosk-02.webp" width="440" height="239" alt="CAD of the curved forming fixture" loading="lazy"></a>
+            <figcaption>Fixture in CAD</figcaption>
+          </figure>
+          <figure style="--r:1.416;--w:383px">
+            <a href="../assets/img/kiosk-03.webp" data-zoom><img src="../assets/img/kiosk-03.webp" width="303" height="214" alt="The fixture built, with a metal skin" loading="lazy"></a>
+            <figcaption>Fixture as built</figcaption>
+          </figure>
+          </div>
+          <div class="figs">
+          <figure style="--r:1.304;--w:288px">
+            <a href="../assets/img/kiosk-04.webp" data-zoom><img src="../assets/img/kiosk-04.webp" width="206" height="158" alt="Clear curved polycarbonate sheet on a concrete floor" loading="lazy"></a>
+            <figcaption>Formed polycarbonate sheet</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Redesigning the installation</h2>
+        <div>
+          <p>The polycarbonate design I inherited took 5 to 10 minutes to install in the field. Lock nuts on the PEM studs could only be tightened from inside the Autokiosk, which was awkward to reach into.</p>
+          <div class="figs">
+          <figure style="--r:0.824;--w:495px">
+            <a href="../assets/img/kiosk-05.webp" data-zoom><img src="../assets/img/kiosk-05.webp" width="361" height="438" alt="Kiosk interior with red arrows marking the lock nuts" loading="lazy"></a>
+            <figcaption>Red arrows mark the lock nuts, reachable only from inside</figcaption>
+          </figure>
+          </div>
+          <h3>The fix</h3>
+          <p>I gave the sides of the polycarbonate a hook shape that constrains them, and modified existing snap latches so the window slides in vertically and latches through the open drawer. I kept the top studs because they were easy to reach and held better than the bottom latches.</p>
+          <div class="figs">
+          <figure style="--r:0.930;--w:558px">
+            <a href="../assets/img/kiosk-06.webp" data-zoom><img src="../assets/img/kiosk-06.webp" width="664" height="714" alt="Clear window with hooked sides and white trim" loading="lazy"></a>
+            <figcaption>The redesigned window</figcaption>
+          </figure>
+          </div>
+          <p>I ordered custom latches from a vendor in China and validated them on the Autokiosk.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:2.340;--w:328px">
+            <a href="../assets/img/kiosk-07.webp" data-zoom><img src="../assets/img/kiosk-07.webp" width="234" height="100" alt="Metal snap latch" loading="lazy"></a>
+            <figcaption>Procured latch</figcaption>
+          </figure>
+          </div>
+          <div class="figs">
+          <figure style="--r:1.026;--w:272px">
+            <a href="../assets/img/kiosk-08.webp" data-zoom><img src="../assets/img/kiosk-08.webp" width="194" height="189" alt="Snap latch closed on the kiosk" loading="lazy"></a>
+            <figcaption>Snap latch engaged</figcaption>
+          </figure>
+          <figure style="--r:1.000;--w:265px">
+            <a href="../assets/img/kiosk-09.webp" data-zoom><img src="../assets/img/kiosk-09.webp" width="594" height="594" alt="Window fitted to a test unit" loading="lazy"></a>
+            <figcaption>Validation on a test unit</figcaption>
+          </figure>
+          </div>
+          <p>I also worked on a newer version for an updated console. It is retained the same way, with the bottom latches moved.</p>
+          <div class="figs">
+          <figure style="--r:0.981;--w:589px">
+            <a href="../assets/img/kiosk-10.webp" data-zoom><img src="../assets/img/kiosk-10.webp" width="422" height="430" alt="Newer window installed on a kiosk" loading="lazy"></a>
+            <figcaption>The newer window version</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Results</h2>
+        <div>
+          <ul>
+            <li>Cut install time by 60%.</li>
+            <li>Took the project from sketch through prototype and validation, and sourced the thermoformed and sheet metal parts.</li>
+            <li>The window is still used in production, and will likely stay until the next generation of the Autokiosk.</li>
+          </ul>
+          <p>My window appears in <a href="https://www.linkedin.com/feed/update/urn:li:activity:7424525164933156864">this video on LinkedIn</a>, at 2:32.</p>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="air-quality-monitor.html"><span>Previous</span>Air Quality Monitor</a>
+      <a href="eclipse.html"><span>Next</span>Project Eclipse</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

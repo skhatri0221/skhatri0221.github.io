@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TAU Glove | Smile Khatri</title>
+  <meta name="description" content="Tactile data-collection glove for robot manipulation research. A project by Smile Khatri.">
+  <meta name="author" content="Smile Khatri">
+  <link rel="canonical" href="https://skhatri0221.github.io/projects/tau-glove.html">
+  <meta property="og:title" content="TAU Glove | Smile Khatri">
+  <meta property="og:description" content="Tactile data-collection glove for robot manipulation research. A project by Smile Khatri.">
+  <meta property="og:image" content="https://skhatri0221.github.io/assets/img/og.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="name" href="../">Smile Khatri</a>
+      <nav aria-label="Main">
+        <a href="../" aria-current="page">Projects</a>
+        <a href="../about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <article>
+      <div class="p-head">
+        <div>
+          <h1>TAU Glove</h1>
+          <p class="sum">TActile Universal Glove for Dexterous Manipulation Research. For our capstone, I’m working in a team of five to build hardware that collects dexterous manipulation data.</p>
+          <dl class="facts">
+          <div><dt>Status</dt><dd>Ongoing</dd></div>
+          <div><dt>Context</dt><dd>Capstone design project, team of 5</dd></div>
+          <div><dt>My role</dt><dd>Mechanical and electrical design</dd></div>
+          <div><dt>Skills</dt><dd>PCB and flex circuit design, KiCad, enclosures</dd></div>
+          </dl>
+        </div>
+        <div class="shot photo"><img src="../assets/img/tau-glove.webp" srcset="../assets/img/tau-glove-sm.webp 800w, ../assets/img/tau-glove.webp 1800w" sizes="(max-width: 60rem) 92vw, 55vw" width="1800" height="1350" alt="White glove with fingertip sensors wired to a black forearm enclosure on a workbench"></div>
+      </div>
+
+      <section class="sec">
+        <h2>System architecture</h2>
+        <div>
+          <p>I worked out the sensor placement and wire management across the glove.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:2.574;--w:880px">
+            <a href="../assets/img/tau-01.webp" data-zoom><img src="../assets/img/tau-01.webp" srcset="../assets/img/tau-01-sm.webp 800w, ../assets/img/tau-01.webp 1300w" sizes="(max-width: 40rem) 92vw, 45vw" width="1300" height="505" alt="Labeled layout: fingertips, interface board, wrist camera, readout enclosure and webcam" loading="lazy"></a>
+            <figcaption>Glove architecture, from fingertip sensors to the forearm electronics</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Fingertip board</h2>
+        <div>
+          <ul>
+            <li>Designed a 4-layer PCBA with a BMI270 IMU and three FPC connectors to collect and transmit tactile force measurements. Force is measured through the voltage of each row and column of electrodes.</li>
+            <li>Took two iterations. Removing the second mounting hole made the board compact enough for a fingertip.</li>
+            <li>Chose I2C for the IMU to reduce the number of wires.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:2.274;--w:880px">
+            <a href="../assets/img/tau-02.webp" data-zoom><img src="../assets/img/tau-02.webp" srcset="../assets/img/tau-02-sm.webp 800w, ../assets/img/tau-02.webp 1312w" sizes="(max-width: 40rem) 92vw, 45vw" width="1312" height="577" alt="Version 1 of the fingertip board beside the smaller current version" loading="lazy"></a>
+            <figcaption>Version 1 and the smaller current version</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Interface board</h2>
+        <div>
+          <p>This sensor hub connects every fingertip to a common board. It routes the signal lines to three 32-pin output connectors and the I2C lines to the main board.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:2.475;--w:880px">
+            <a href="../assets/img/tau-03.webp" data-zoom><img src="../assets/img/tau-03.webp" srcset="../assets/img/tau-03-sm.webp 800w, ../assets/img/tau-03.webp 1287w" sizes="(max-width: 40rem) 92vw, 45vw" width="1287" height="520" alt="Interface board with labeled connectors for each finger" loading="lazy"></a>
+            <figcaption>Interface board, with a connector for each finger</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Flexible circuits</h2>
+        <div>
+          <ul>
+            <li>Taught myself flexible printed circuit design in KiCad and had the parts made by JLCPCB.</li>
+            <li>Followed the 10× bend radius JLCPCB recommends for dynamic flexing.</li>
+            <li>Copper traces are printed on polyimide. In the next iteration, the column traces will sit closer together to increase sensing density.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:1.960;--w:880px">
+            <a href="../assets/img/tau-04.webp" data-zoom><img src="../assets/img/tau-04.webp" width="782" height="399" alt="Column circuit, Velostat layer and row circuit, then the assembled sensor" loading="lazy"></a>
+            <figcaption>Sensor construction: Velostat between the column and row circuits</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Fingertip</h2>
+        <div>
+          <p>I designed a version of the fingertip, and surface-modeled the flexible circuits that wrap around it.</p>
+          <div class="figs">
+          <figure class="chart" style="--r:2.798;--w:880px">
+            <a href="../assets/img/tau-05.webp" data-zoom><img src="../assets/img/tau-05.webp" srcset="../assets/img/tau-05-sm.webp 800w, ../assets/img/tau-05.webp 1234w" sizes="(max-width: 40rem) 92vw, 45vw" width="1234" height="441" alt="CAD model of the fingertip beside the physical prototype" loading="lazy"></a>
+            <figcaption>Fingertip in CAD and as a prototype</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Forearm enclosure</h2>
+        <div>
+          <ul>
+            <li>Holds three boards: the readout board that processes the tactile signals, the MCU, and a Raspberry Pi Zero 2 W.</li>
+            <li>M2.5 standoffs stack the boards vertically.</li>
+            <li>The two-part enclosure locates with a lip and groove.</li>
+            <li>Next step: better heat dissipation from the Raspberry Pi, for the wearer’s comfort.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:2.513;--w:880px">
+            <a href="../assets/img/tau-06.webp" data-zoom><img src="../assets/img/tau-06.webp" srcset="../assets/img/tau-06-sm.webp 800w, ../assets/img/tau-06.webp 1264w" sizes="(max-width: 40rem) 92vw, 45vw" width="1264" height="503" alt="Transparent CAD view, solid CAD view and the printed enclosure" loading="lazy"></a>
+            <figcaption>Forearm enclosure in CAD and as built</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Wrist camera mount</h2>
+        <div>
+          <p>This enclosure secures a Raspberry Pi Camera 3 to the wrist of the person collecting data.</p>
+          <ul>
+            <li>Only two M2 screws, to minimize hardware.</li>
+            <li>Two datum pins locate the camera PCBA, and a lip and groove aligns the outer shell.</li>
+            <li>The wrist strap is breathable and slightly stretchy for comfort.</li>
+          </ul>
+          <div class="figs">
+          <figure class="chart" style="--r:2.545;--w:880px">
+            <a href="../assets/img/tau-07.webp" data-zoom><img src="../assets/img/tau-07.webp" srcset="../assets/img/tau-07-sm.webp 800w, ../assets/img/tau-07.webp 1237w" sizes="(max-width: 40rem) 92vw, 45vw" width="1237" height="486" alt="Concept, exploded view and prototype of the wrist camera mount" loading="lazy"></a>
+            <figcaption>Concept, exploded view and prototype</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <h2>Robot hand build</h2>
+        <div>
+          <p>A teammate and I built the open-source ORCA hand, which we’ll use to validate the collected data and the manipulation policy. I learned tendon routing and knot tying, and how to assemble the pins, bearings and Dynamixel servos.</p>
+          <div class="figs">
+          <figure style="--r:0.750;--w:450px">
+            <a href="../assets/img/tau-08.webp" data-zoom><img src="../assets/img/tau-08.webp" srcset="../assets/img/tau-08-sm.webp 800w, ../assets/img/tau-08.webp 1350w" sizes="(max-width: 40rem) 92vw, 45vw" width="1350" height="1800" alt="Black and white humanoid robot hand giving a thumbs up" loading="lazy"></a>
+            <figcaption>The assembled ORCA hand</figcaption>
+          </figure>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="sketching-robot.html"><span>Previous</span>Sketching Robot</a>
+      <a href="parallel-scara.html"><span>Next</span>Parallel SCARA</a>
+    </nav>
+  </main>
+
+  <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <p>Interested in my work? Get in touch.</p>
+      <ul>
+        <li><a href="mailto:skhatri@uwaterloo.ca">skhatri@uwaterloo.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/smilekhatri/">LinkedIn</a></li>
+        <li><a href="https://github.com/skhatri0221">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
